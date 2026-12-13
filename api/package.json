@@ -10,8 +10,8 @@
   "author": "",
   "license": "ISC",
   "dependencies": {
-    "@azure/logger": "1.1.4",
-    "@azure/storage-blob": "12.26.0",
+    "@azure/logger": "1.4.0",
+    "@azure/storage-blob": "12.34.0",
     "body-parser": "1.20",
     "concurrently": "^7.4.0",
     "cors": "^2.8.5",
